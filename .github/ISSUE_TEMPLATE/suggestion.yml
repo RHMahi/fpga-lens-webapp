@@ -1,0 +1,16 @@
+name: Suggest an idea
+description: A feature, a lab, a board part or anything that would make FPGA Lens better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like FPGA Lens to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: How would this help you or other students? An example from class is welcome.

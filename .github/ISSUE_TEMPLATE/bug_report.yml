@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something in FPGA Lens does not work as you expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report this. A small example that shows the problem helps most.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Paste any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Verilog (and .xdc) that shows the problem
+      description: Paste the code, or attach the ZIP from **Export** in the app.
+      render: verilog
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: e.g. Chrome 131 on Windows 11

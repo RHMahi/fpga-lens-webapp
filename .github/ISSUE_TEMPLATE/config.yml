@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open FPGA Lens
+    url: https://fpga-lens.vercel.app/
+    about: The app itself, running in your browser.
