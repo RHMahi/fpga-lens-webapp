@@ -1,7 +1,8 @@
-# FPGA Lens
+# FPGA Lens: a virtual Basys 3 FPGA board in your browser
 
-**A virtual Basys 3 FPGA board in your browser.** Write Verilog, press Run, and use your design on a 3D board: flip
-the switches, press the buttons, and watch the LEDs and the seven-segment display respond.
+Write Verilog, press Run, and use your design on a 3D Basys 3 board: flip the switches, press the buttons, and watch
+the LEDs and the seven-segment display respond. FPGA Lens is an online Basys 3 simulator for students who want to
+practise Verilog and digital logic without the hardware or a Vivado install.
 
 ### [▶ Open FPGA Lens](https://fpga-lens.vercel.app/)
 
@@ -10,7 +11,7 @@ Free, no account, nothing to install. Use a desktop browser such as Chrome, Edge
 > ⭐ **If FPGA Lens helps you, please star this repository** (the button at the top right). It is free and helps other
 > students find it.
 
-![A design running on the 3D Basys 3 board](images/fpga-lens.png)
+![Demo: running Verilog on the virtual Basys 3 board, first switches driving LEDs, then hex digits on the seven-segment display](images/fpga-lens-demo.gif)
 
 ## Features
 
@@ -34,6 +35,44 @@ Free, no account, nothing to install. Use a desktop browser such as Chrome, Edge
 |---|---|
 | ![Circuit editor](images/circuit-editor.png) | ![Breadboard wired to the 3D board](images/breadboard-demo.png) |
 
+<details>
+<summary><b>All 47 labs</b></summary>
+
+**Verilog labs**
+
+1. LED control
+2. AND, OR, NOT gates
+3. XOR logic
+4. Two-input multiplexer
+5. Half adder
+6. Full adder
+7. Four-bit binary counter
+8. Up/down counter
+9. Seven-segment decoder
+10. Shift register
+11. Clock divider
+12. Simple comparator
+13. Finite state machine: turnstile
+14. Traffic light controller
+15. Sequence detector
+16. Digital lock
+17. UART transmitter
+18. Multi-module digital system
+
+**Digital logic labs, built in the circuit editor**
+
+| Experiment | Labs | What you build |
+|---|---|---|
+| 1. Fundamentals of logic gates | 7 | Truth tables, then NAND, NOR, OR, AND and XOR from other gates |
+| 2. Binary and Gray code | 4 | Converters in both directions with XOR, NAND and NOR gates |
+| 3. Adder and subtractor | 3 | Full adder, full subtractor, 4-bit adder |
+| 4. Multiplexer and demultiplexer | 4 | 4×1 MUX, 1×4 DEMUX, the two joined, a function with a MUX |
+| 5. Magnitude comparator | 2 | 2-bit and 4-bit comparators |
+| 6. Flip-flops | 7 | SR, D, JK and T truth tables, then conversions between them |
+| 7. Synchronous counters | 2 | 3-bit up counter and BCD (MOD 10) counter with JK flip-flops |
+
+</details>
+
 ## Quick start
 
 1. [Open FPGA Lens](https://fpga-lens.vercel.app/). The editor starts with a small design: `assign led = sw;`.
@@ -43,6 +82,23 @@ Free, no account, nothing to install. Use a desktop browser such as Chrome, Edge
 
 FPGA Lens is for practising at home. It does not program a real board, and its clock runs slower than the real
 100 MHz one, so use a smaller divider when you want to see a slow blink.
+
+## Questions
+
+**Do I need a Basys 3 board or Vivado?** No. Everything runs in your browser. To program a real board you still need
+Vivado.
+
+**Will my design work on a real Basys 3?** FPGA Lens builds it for the same chip and can use the same `.xdc` pin names,
+but it does not check timing. Build it in Vivado before you rely on it.
+
+**Can I use VHDL or SystemVerilog?** Not now. FPGA Lens takes Verilog (`.v`) files.
+
+**Is my code uploaded?** No. It is built and simulated on your own computer. A share link holds the project itself, so
+anyone you give the link to can open it.
+
+**Does it work on a phone?** The page opens, but the layout is made for a laptop or desktop screen.
+
+**Can I use it in a class?** Yes. Send students the link; they need no accounts and no installation.
 
 ## Found a problem?
 
