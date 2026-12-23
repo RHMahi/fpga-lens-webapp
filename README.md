@@ -96,6 +96,9 @@ but it does not check timing. Build it in Vivado before you rely on it.
 **Is my code uploaded?** No. It is built and simulated on your own computer. A share link holds the project itself, so
 anyone you give the link to can open it.
 
+**Does the site count visits?** Yes, with Vercel Web Analytics: which page, the site you came from, country, browser and
+device type. It uses no cookies, and your code is never part of it.
+
 **Does it work on a phone?** The page opens, but the layout is made for a laptop or desktop screen.
 
 **Can I use it in a class?** Yes. Send students the link; they need no accounts and no installation.
