@@ -118,6 +118,11 @@ as a ZIP).
 For questions, suggestions or working together, [open an issue](https://github.com/RHMahi/fpga-lens-webapp/issues/new/choose)
 or reach the author on GitHub: [@RHMahi](https://github.com/RHMahi).
 
+## Manual
+
+**[📘 FPGA Lens Manual (বাংলা + English)](MANUAL.md)** explains every feature: what it does, when to use it, and what to
+check when something goes wrong. It is also in the app, behind **Manual** in the toolbar.
+
 ## About this repository
 
 This is the public page of FPGA Lens: its features, news and feedback. The source code is not published here.
