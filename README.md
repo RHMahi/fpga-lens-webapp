@@ -8,6 +8,8 @@ practise Verilog and digital logic without the hardware or a Vivado install.
 
 Free, no account, nothing to install. Use a desktop browser such as Chrome, Edge or Firefox.
 
+[How the simulator works](https://fpga-lens.vercel.app/fpga-simulator.html) · [All 47 labs](https://fpga-lens.vercel.app/labs.html) · [Manual (বাংলা)](https://fpga-lens.vercel.app/manual.html)
+
 > ⭐ **If FPGA Lens helps you, please star this repository** (the button at the top right). It is free and helps other
 > students find it.
 
